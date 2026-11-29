@@ -7,43 +7,44 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+
   <header class="navbar">
     <div class="logo">Gugan K</div>
     <nav class="nav-links">
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
+      <a href="#home" data-section="home">Home</a>
+      <a href="#about" data-section="about">About</a>
+      <a href="#projects" data-section="projects">Projects</a>
+      <a href="#skills" data-section="skills">Skills</a>
+      <a href="#education" data-section="education">Education</a>
+      <a href="#contact" data-section="contact">Contact</a>
     </nav>
-    <button class="theme-toggle" aria-label="Toggle dark mode">
-      <svg id="theme-sun" width="20" height="20" viewBox="0 0 24 24"><path fill="#f5f5f5" d="M12 2c1.1 0 2 .9 2 2v14c0 1.1-.9 2-2 2s-2-.9-2-2V4c0-1.1.9-2 2-2zM7 4v12h2V4H7zm5 0v12h2V4h-2zm3.5 7.5c-.83 0-1.5-.67-1.5-1.5v-5c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5v5c0 .83-.67 1.5-1.5 1.5zM12 9c1.38 0 2.5 1.12 2.5 2.5s-1.12 2.5-2.5 2.5S9.62 12.88 9 12 7.62 9.38 7 8.5 8.38 7 9.5 7s1.12 2.5 2.5 2.5z"/></svg>
-      <svg id="theme-moon" width="20" height="20" viewBox="0 0 24 24" style="display:none"><path fill="#1a1a2e" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 9.5c-2.48 0-4.75 1.26-6.5 3.55C6.57 14.33 5 12.6 5 11.5 5 10.37 6.37 9 8.5 9c.79 0 1.53-.1 2.25-.28 1.51.77 3.78 3.05 6.5 3.55C17.43 14.33 16 12.6 16 11.5 16 10.37 15.63 9 13.5 9zm1.5 3c-.83 0-1.5-.67-1.5-1.5v-5c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5v5c0 .83-.67 1.5-1.5 1.5zm0 4c-.83 0-1.5-.67-1.5-1.5v-5c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5v5c0 .83-.67 1.5-1.5 1.5z"/></svg>
+    <button class="theme-toggle" aria-label="Toggle light mode">
+      <svg id="theme-sun" width="20" height="20" viewBox="0 0 24 24"><path fill="#fcd34d" d="M12 2c1.1 0 2 .9 2 2v14c0 1.1-.9 2-2 2s-2-.9-2-2V4c0-1.1.9-2 2-2zM7 4v12h2V4H7zm5 0v12h2V4h-2zm3.5 7.5c-.83 0-1.5-.67-1.5-1.5v-5c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5v5c0 .83-.67 1.5-1.5 1.5zM12 9c1.38 0 2.5 1.12 2.5 2.5s-1.12 2.5-2.5 2.5S9.62 12.88 9 12 7.62 9.38 7 8.5 8.38 7 9.5 7s1.12 2.5 2.5 2.5z"/></svg>
+      <svg id="theme-moon" width="20" height="20" viewBox="0 0 24 24" style="display:none"><path fill="#1e293b" d="M12 2c-5.523 0-10 4.477-10 10s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm0 9.5c-2.19 0-4.253.875-5.714 2.18C7.09 13.195 5.5 12.5 5.5 11.5 5.5 10.37 6.87 9 8.5 9c.79 0 1.53-.1 2.25-.28 1.51.77 3.78 3.05 6.5 3.55C17.43 14.33 16 12.6 16 11.5 16 10.37 15.63 9 13.5 9zm1.5 3c-.83 0-1.5-.67-1.5-1.5v-5c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5v5c0 .83-.67 1.5-1.5 1.5zm0 4c-.83 0-1.5-.67-1.5-1.5v-5c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5v5c0 .83-.67 1.5-1.5 1.5z"/></svg>
     </button>
   </header>
 
   <section class="hero" id="home">
     <div class="hero-content">
       <h1>Gugan K</h1>
-      <h2>3rd Year B.E. Computer Science Engineering Student</h2>
-      <p>Full-Stack Developer building scalable web applications with modern technologies.</p>
+      <h2>Frontend Developer</h2>
+      <p>Building intuitive user interfaces with modern web technologies.</p>
       <div class="hero-tags">
-        <span>React.js</span>
-        <span>Node.js</span>
-        <span>MongoDB</span>
-        <span>Firebase</span>
+        <span>React</span>
+        <span>JavaScript</span>
+        <span>CSS</span>
+        <type>HTML</type>
       </div>
       <a href="#projects" class="btn">View Projects</a>
     </div>
     <div class="hero-image">
       <div class="placeholder-img">
         <svg width="300" height="300" viewBox="0 0 300 300">
-          <rect width="300" height="300" fill="#1a1a2e"/>
-          <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#8892b0" font-family="Inter" font-size="24" font-weight="600">GK</text>
+          <rect width="300" height="300" fill="#cbd5e1"/>
+          <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#64748b" font-family="Outfit" font-size="24" font-weight="600">GK</text>
         </svg>
       </div>
     </div>
@@ -55,25 +56,26 @@
         <h2>About Me</h2>
       </div>
       <div class="about-content">
-        <p>Pre-final year (3rd Year, 6th Semester) Computer Science Engineering undergraduate with a strong foundation in object-oriented programming, full-stack web development, and database management. Experienced in building role-based web applications and user-centric software solutions using React.js, TypeScript, Node.js, Python, and Java.</p>
-        <p>I thrive on turning complex requirements into clean, scalable code. Whether it's designing database schemas, building interactive front-ends, or optimizing backend workflows, I enjoy working on challenges that push me to grow.</p>
+        <p>Frontend developer passionate about creating beautiful, accessible, and performant user interfaces. Specialized in React.js, TypeScript, and modern CSS techniques.</p>
+        <p>I love turning complex designs into clean, interactive code. From pixel-perfect implementations to smooth animations, I enjoy the craft of building digital experiences that users love.</p>
         <div class="about-stats">
-          <div class="stat-item">
-            <span class="stat-number">8.07</span>
-            <span class="stat-label">CGPA</span>
-          </div>
           <div class="stat-item">
             <span class="stat-number">3</span>
             <span class="stat-year">Years</span>
           </div>
           <div class="stat-item">
-            <span class="stat-number">2</span>
-            <span class="stat-label">Internships</span>
+            <span class="stat-number">15</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">5</span>
+            <span class="stat-label">Tech Stack</span>
           </div>
         </div>
         <div class="badges">
-          <span>J.J. College of Engineering and Technology</span>
-          <span>2024 - 2028</span>
+          <span>React.js</span>
+          <span>TypeScript</span>
+          <span>Vite</span>
         </div>
       </div>
     </section>
@@ -86,18 +88,18 @@
         <article class="project-card">
           <div class="project-image">
             <svg width="400" height="250" viewBox="0 0 400 250">
-              <rect width="400" height="250" fill="#1a1a2e"/>
-              <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#8892b0" font-family="Inter" font-size="16" font-weight="500">Event Booking Platform</text>
+              <rect width="400" height="250" fill="#cbd5e1"/>
+              <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#64748b" font-family="Outfit" font-size="16" font-weight="500">Task Manager</text>
             </svg>
           </div>
           <div class="project-info">
-            <h3>Event Booking & Ticketing Application</h3>
-            <p>Full-stack web application enabling users to browse events, reserve seats, and receive digital tickets. Implemented real-time ticket availability validation, structured booking workflows, and automated digital ticket generation for smooth attendee check-in.</p>
+            <h3>Task Management App</h3>
+            <p>A sleek task management application with drag-and-drop functionality, real-time synchronization, and beautiful animations. Built with modern web standards.</p>
             <div class="tags">
-              <span>React.js</span>
+              <span>React</span>
               <span>Node.js</span>
+              <span>Express</span>
               <span>MongoDB</span>
-              <span>Firebase</span>
             </div>
           </div>
         </article>
@@ -105,18 +107,18 @@
         <article class="project-card">
           <div class="project-image">
             <svg width="400" height="250" viewBox="0 0 400 250">
-              <rect width="400" height="250" fill="#1a1a2e"/>
-              <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#8892b0" font-family="Inter" font-size="16" font-weight="500">Medi Diag Report App</text>
+              <rect width="400" height="250" fill="#cbd5e1"/>
+              <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#64748b" font-family="Outfit" font-size="16" font-weight="500">Weather App</text>
             </svg>
           </div>
           <div class="project-info">
-            <h3>Medi Diag Report App</h3>
-            <p>Healthcare application allowing patients and labs to organize, access, and track diagnostic test reports digitally. Designed structured interface for viewing test parameters, managing report records securely, and streamlining diagnostic history retrieval.</p>
+            <h3>Weather Dashboard</h3>
+            <p>A responsive weather application with real-time data, animated backgrounds, and location-based forecasts. Integrated with third-party weather APIs.</p>
             <div class="tags">
-              <span>React.js</span>
-              <span>Node.js</span>
-              <span>Firebase Firestore</span>
-              <span>REST API</span>
+              <span>React</span>
+              <span>API</span>
+              <span>CSS Animations</span>
+              <span>Fetch</span>
             </div>
           </div>
         </article>
@@ -124,18 +126,18 @@
         <article class="project-card">
           <div class="project-image">
             <svg width="400" height="250" viewBox="0 0 400 250">
-              <rect width="400" height="250" fill="#1a1a2e"/>
-              <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#8892b0" font-family="Inter" font-size="16" font-weight="500">Chat Application</text>
+              <rect width="400" height="250" fill="#cbd5e1"/>
+              <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#64748b" font-family="Outfit" font-size="16" font-weight="500">Portfolio Site</text>
             </svg>
           </div>
           <div class="project-info">
-            <h3>Real-time Chat Platform</h3>
-            <p>Full-stack messaging application with real-time message synchronization, user authentication, and chat room management. Built with WebSocket integration for instant delivery and end-to-end encryption for privacy.</p>
+            <h3>Personal Portfolio</h3>
+            <p>A modern, responsive portfolio website with smooth animations, dark/light mode toggle, and interactive elements. Showcasing frontend development skills.</p>
             <div class="tags">
-              <span>React.js</span>
-              <span>Node.js</span>
-              <span>Socket.io</span>
-              <span>MongoDB</span>
+              <span>HTML</span>
+              <span>CSS</span>
+              <type>JavaScript</span>
+              <span>React</span>
             </div>
           </div>
         </article>
@@ -148,31 +150,20 @@
       </div>
       <div class="skills-container">
         <div class="skill-category">
-          <h3>Programming Languages</h3>
-          <div class="skill-bars">
-            <div class="skill-bar"><span>Java</span><div style="width: 85%"></div></div>
-            <div class="skill-bar"><span>Python</span><div style="width: 90%"></div></div>
-            <div class="skill-bar"><span>C</span><div style="width: 75%"></div></div>
-            <div class="skill-bar"><span>C++</span><div style="width: 70%"></div></div>
-            <div class="skill-bar"><span>Kotlin</span><div style="width: 60%"></div></div>
-          </div>
-        </div>
-        <div class="skill-category">
-          <h3>Web Technologies</h3>
+          <h3>Frontend</h3>
           <div class="skill-bars">
             <div class="skill-bar"><span>React.js</span><div style="width: 95%"></div></div>
-            <div class="skill-bar"><span>Node.js</span><div style="width: 85%"></div></div>
             <div class="skill-bar"><span>JavaScript</span><div style="width: 90%"></div></div>
+            <div class="skill-bar"><span>TypeScript</span><div style="width: 80%"></div></div>
             <div class="skill-bar"><span>HTML/CSS</span><div style="width: 95%"></div></div>
           </div>
         </div>
-        <div class="skill-category">
-          <h3>Databases & Tools</h3>
+        <div class "skill-category">
+          <h3>Backend</h3>
           <div class="skill-bars">
-            <div class="skill-bar"><span>MySQL</span><div style="width: 80%"></div></div>
-            <div class="skill-bar"><span>MongoDB</span><div style="width: 85%"></div></div>
-            <div class="skill-bar"><span>Firebase Firestore</span><div style="width: 80%"></div></div>
-            <div class="skill-bar"><span>Git</span><div style="width: 90%"></div></div>
+            <div class="skill-bar"><span>Node.js</span><div style="width: 70%"></div></div>
+            <div class="skill-bar"><span>Express</span><div style="width: 65%"></div></div>
+            <div class="skill-bar"><span>MongoDB</span><div style="width: 80%"></div></div>
           </div>
         </div>
       </div>
@@ -184,22 +175,14 @@
       </div>
       <div class="education-container">
         <div class="education-card">
-          <div class="degree">B.E. Computer Science Engineering</div>
-          <div class="college">J.J. College of Engineering and Technology</div>
-          <div class>Current Standing: 3rd Year, 6th Semester | CGPA: 8.07</div>
-          <div class="period">2024 – 2028</div>
+          <div class="degree">B.E. Computer Science</div>
+          <div class="college">College of Engineering</div>
+          <div class="period">2022 – 2026</div>
         </div>
         <div class="education-card">
-          <div class="degree">Class XII</div>
-          <div class="college">SRM Public School, Thuraiyur</div>
-          <div class>Percentage: 72.4%</div>
-          <div class="period">2020 – 2024</div>
-        </div>
-        <div class="education-card">
-          <div class="degree">Class X</div>
-          <div class="college">SRM Public School, Thuraiyur</div>
-          <div class>CGPA: 91.4%</div>
-          <div class="period">2019 – 2020</div>
+          <div class="degree">High School</div>
+          <div class="college">Public School</div>
+          <div class="period">2018 – 2022</div>
         </div>
       </div>
     </section>
@@ -214,30 +197,4 @@
           <p>kgugan3010@gmail.com</p>
           <div class="social-links">
             <a href="https://github.com/gugank123" target="_blank" rel="noopener noreferrer">
-              <svg width="20" height="20" viewBox="0 0 24 24"><path fill="#8892b0" d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.236 1.839 1.236l1.894 1.894 3.403 3.403 1.053 1.053c.039.039.062.075.062.115 0 .211-.011.415-.162.632-2.772-.256-5.363-1.315-5.363-5.698v-1.294c-.087-.244-.184-.453-.287-.656.8.373 1.825.743 1.825 1.325v3.086c0 1.029.245 1.853.645 2.582.383.721 1.108.794 1.466.568l3.18-3.18c.18-.18.452-.287.711-.287 1.024 0 1.84.823 1.84 1.845v1.294c0 2.825 2.14 5.12 4.897 5.698.617.107.887.035.887.035 1.076.088 1.235.162 1.854.25 2.222.379 1.538.326 3.077.16 4.007-.447l.442.442.058.058c.088.087.18.167.28.258 1.518.89 2.337 1.566 2.337 3.24 0 1.678-.978 2.878-2.337 3.24-.26.09-.54.168-.83.168-.28 0-.577-.02-1.08-.037.627-.133 1.168-.39 1.617-.655l.168-.168c.039-.039.062-.075.062-.115 0-.21-.01-.413-.162-.632 2.726.416 5.378 1.406 5.378 4.888v1.294c0 1.587-.016 3.067.016 4.655.055.583.177.952.4 1.188l1.837 1.837c-.168.168-.35.288-.552.288-.315 0-.678-.135-.933-.39l-1.808-1.808c-.429-.429-.663-.87-.663-1.368v-3.176c0-.705.213-1.195.577-1.48l1.868-1.868c.147-.146.266-.27.368-.398 1.042-1.228 1.297-2.772.897-4.082-.398-.13-1.01-.288-1.86-.288-1.1 0-1.829.33-2.438.87l-1.868 1.868c-.358.363-.693.774-.953 1.188-.256.416-.488.84-.663 1.232l-.058.058zM12 2.165c3.032 0 5.478 1.692 6.73 4.303.696.888.973 1.903.973 3.088 0 1.395-.318 2.655-.973 3.477-.339.47-.813.776-1.327.885-.568.083-1.118.083-1.672 0-2.055-.415-3.575-1.418-4.393-1.027-.297-.234-1.031-.028-1.65.288l-.168.168c-.334.333-.67.674-.932 1.012-.187.238-.354.51-.472.813-.14.333-.27.695-.352 1.093-.068.317.21.57.39 1.022.12.31.27.58.43 1.02.3 1.078-.17 2.133-.693 2.887-1.23.41-.31.645-.7 .797-1.18.068-.23.087-.481.087-.732 0-.21-.01-.41-.02-.617-.133-.66-.53-.66-1.085v-1.806c0-.532.18-.867.51-1.07.27-.168.54-.318.83-.318.165 0 .33.008.485.02 1.375.133 2.29.528 2.29 2.615v1.806c0 .557-.03.897-.087 1.117l.168.168z"/></svg>
-            </a>
-            <a href="https://linkedin.com/in/gugan3010" target="_blank" rel="noopener noreferrer">
-              <svg width="20" height="20" viewBox="0 0 24 24"><path fill="#8892b0" d="M20.447 20.452h-3.554v-5.418c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.518h-5.069v-5.52c-1.337 0-1.567-.708-1.567-1.585 0-.877.23-1.585.987-1.585h3.388c.491 0 .658.05.658.196v2.875c0 .129-.037.264-.11.396l2.647 2.647.008.008 2.646-2.646c.073-.074.11-.168.11-.293v-3.498h5.598v3.498c0 1.025-.027 2.096-.818 2.875-.337.47-.781.753-1.305.887l-2.646 2.646c-.073.074-.169.11-.293.11zM5.333 7.433c-.697 0-1.269.562-1.269 1.263v7.725c0 .68.503 1.227 1.128 1.227h.007c.668 0 1.208-.517 1.208-1.168v-7.733c0-.707-.54-1.263-1.208-1.263h-.007zM8.79 15.36h7.42c.963 0 1.411-.512 1.411-1.398v-3.428c0-.886-.448-1.398-1.411-1.398h-7.42c-.963 0-1.411.512-1.411 1.398v3.428c0 .886.448 1.398 1.411 1.398zM8.79 9.765h7.42c.963 0 1.411-.512 1.411-1.398v-3.428c0-.886-.448-1.398-1.411-1.398h-7.42c-.963 0-1.411.512-1.411 1.398v3.428c0 .886.448 1.398 1.411 1.398z"/></svg>
-            </a>
-          </div>
-        </div>
-        <form class="contact-form">
-          <input type="text" placeholder="Your Name" required>
-          <input type="email" placeholder="Your Email" required>
-          <textarea rows="4" placeholder="Your Message" required></textarea>
-          <button type="submit" class="btn">Send Message</button>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="footer-content">
-      <p>© 2026 Gugan K. All rights reserved.</p>
-      <p>Built with clean code and passion for software development</p>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
-</html>
+              <svg width="20" height="20" viewBox="0 0 24 24"><path fill="#64748b" d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.236 1.839 1.236l1.894 1.894 3.403 3.403 1.053 1.053c.039.039.062.075.062.115 0 .211-.011.415-.162.632-2.772-.256-5.363-1.315-5.363-5.698v-1.294c-.087-.244-.184-.453-.287-.656.8.373 1.825.743 1.825 1.325v3.086c0 1.029.245 1.853.645 2.582.383.721 1.108.794 1.466.568l3.18-3.18c.18-.18.452-.287.711-.287 1.024 0 1.84.823 1.84 1.845v1.294c0 2.825 2.14 5.12 4.897 5.698.617.107.887.035.887.035 1.076.088 1.235.162 1.854.25 2.222.379 1.538.326 3.077.16 4.007-.447l.442.442.058.058c.088.087.18.167.28.258 1.518.89 2.337 1.566 2.337 3.24 0 1.678-.978 2.878-2.337 3.24-.26.09-.54.168-.83.168-.28 0-.577-.02-1.08-.037.627-.133 1.168-.39 1.617-.655l.168-.168c.039-.039.062-.075.062-.115 0-.21-.01-.413-.162-.632 2.726.416 5.378 1.406 5.378 4.888v1.294c0 1.587-.016 3.067.016 4.655.055.583.177.952.4 1.188l1.837 1.837c-.168.168-.35.288-.552.288-.315 0-.678-.135-.933-.39l-1.808-1.808c-.429-.429-.663-.87-.663-1.368v-3.176c0-.705.213-1.195.577-1.48l1.868-1.868c.147-.146.266-.270.368-.398 1.042-1.228 1.297-2.772.897-4.082-.398-.13-1.01-.288-1.86-.288-1.1 0-1.829.33-2.438.87l-1.868 1.868c-.358.363-.693.774-.953 1.188-.256.416-.488.84-.663 1.232l-.058.058zM12 2.165c3.032 0 5.478 1.692 6.73 4.303.696.888.973 1.903.973 3.088 0 1.395-.318 2.655-.973 3.477-.339.47-.813.776-1.327.885-.568.083-1.118.083-1.672 0-2.055-.415-3.575-1.418-4.393-1.027-.297-.234-1.031-.028-1.65.288l-.168.168c-.334.333-.67.674-.932 1.012-.187.238-.354.51-.472.813-.14.333-.27.695-.352 1.093-.068.317.21.57.39 1.022.12.31.27.58.43 1.02.3 1.078-.17 2.133-.693 2.887-1.23.41-.31.645-.7 .797-1.18.068-.23.087-.481.087-.732 0-.21-.01-.41-.02-.617-.133-.66-.53-.66-1.085v-1.806c0-.532.18-.867.51-1.07.27-.168.54-.318.83-.318.165 0 .33.008.485.02 1... (line truncated to 2000 chars)
